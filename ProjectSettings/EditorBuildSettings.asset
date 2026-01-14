@@ -1,0 +1,10 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes: []
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: bff7abe4b610d97499a697126180f488, type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: 4b66ad13fd347724a8e67be9ee492bad, type: 2}
